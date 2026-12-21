@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "basic-auth": "^2.0.1",
-    "cls-rtracer": "^2.6.3",
+    "cls-rtracer": "^3.0.0",
     "winston": "^3.17.0"
   },
   "publishConfig": {
